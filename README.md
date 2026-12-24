@@ -13,6 +13,6 @@ Entry (see `entry.txt`):
 - Run: `python3 main.py` (writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR`, or `/output` if unset).
 - Competition: `u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31`
 - Deadline: 2026-12-26 13:25 CST · $2 / 10 places
-- Status: built locally only; not submitted.
+- Status: tested 2026-12-24, main.py prints the tagline at 101/140 characters and writes entry.txt.
 
 Referral code: jp78xf82
